@@ -1,4 +1,4 @@
-# Hi there! 👋 I'm Frank Fernández
+# Hi there! 👋 I'm Frank Fernandez
 
 🎓 **Industrial Engineering** at Universidad Nacional de Trujillo (UNT), Peru.
 
